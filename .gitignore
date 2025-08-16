@@ -1,0 +1,11 @@
+# Secret credential files
+aspiresetgo-a3f340731999.json
+.env
+
+# Python generated cache folder
+__pycache__/
+
+# IDE and OS specific files (optional but good practice)
+.idea/
+.vscode/
+*.DS_Store
